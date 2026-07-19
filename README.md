@@ -29,7 +29,7 @@ stay isolated on disk (not globally auto-loaded).
 > once v0.1 is tagged. For now, from source:
 
 ```bash
-git clone <repo> && cd become-role
+git clone https://github.com/prikotov/become-role.git && cd become-role
 composer install
 bin/become-role <role|file>
 ```
