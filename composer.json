@@ -1,0 +1,30 @@
+{
+    "name": "prikotov/become-role",
+    "description": "Resolve an agent role and declare its lazily-loaded skills as a standard catalog. A convention + tiny fail-fast CLI for role-based agent skills (pi/codex/Claude Code/any).",
+    "type": "project",
+    "license": "MIT",
+    "keywords": ["agent", "skills", "roles", "llm", "pi", "codex", "claude", "agentskills", "cli"],
+    "require": {
+        "php": ">=8.4",
+        "symfony/console": "^8.0",
+        "symfony/yaml": "^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "bin": ["bin/become-role"],
+    "autoload": {
+        "psr-4": {
+            "Prikotov\\BecomeRole\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Prikotov\\BecomeRole\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

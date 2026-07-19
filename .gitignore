@@ -1,0 +1,8 @@
+/vendor/
+/build/
+/tools/
+*.phar
+*.sfx
+*.exe
+/.phpunit.result.cache
+/.phpunit.cache/
